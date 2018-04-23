@@ -9,3 +9,6 @@ Yes, you can. I have written a file maintain.php. I recommend to run this script
 
 # Can i share my photos?
 No. This ins't planned yet. Sure, the gallery looks like a OneDrive or Google Photos clone, but that's not the goal of this plugin. But when you will code it yourself, your changes are very welcome as pull request.
+
+# Some folders/album have no thumbnail. Why?
+Only when a folder has images in it, they are used as thumbnail. If a folder has no images, no thumbnails can be created. A folder with only some subfolders does not have images and no thumbnail could be generated. For a folder thumbnail, the latest image by date is used for the thumbnail. However, if you place a image with the name "folder.jpg" in a folder, this "folder.jpg" is used to represent the thumbnail. The folder.jpg is not take in account as photo and as such not displayed as photo in a album.
