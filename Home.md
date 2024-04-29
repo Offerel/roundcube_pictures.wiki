@@ -8,6 +8,17 @@ This is a very simple pictures/gallery plugin for Roundcube. You can view your p
 - You can specify folders and images you didn't want to see in your gallery in the option $config['skip_objects']
 - Activate the plugin in /config/config.inc.php in the way that you add it to the active plugins array, like `$config['plugins'] = array('pictures');`
 
+# Issues
+## How to report bugs
+If the plugin does not work as expected, the errors can be reported as new [issues](https://codeberg.org/Offerel/roundcube_pictures/issues). I will try to fix the problem. However, I need your help to find the cause of the problem. Important are especially some log files.
+
+- This is mainly the output of the browser's **webconsole**.  In most browsers under Windows, you can access it by pressing the <kbd>F12</kbd> key, please tell me all listed errors and warnings.
+- The output of the **Roundcube error log** file is also useful.
+- Sometimes the cause is also the server configuration. There are two logfiles of the webserver: **error.log** and **access.log**
+- PHP errors should be logged in a separate PHP error logfile
+
+Please also note that I can only give very limited tips and advice on server configuration. Server configuration is mostly up to you or your hosting provider.
+
 # FAQ
 ## Which formats are supported?
 Supported formats are jpg, jpeg, webp, mp3, mp4, 3gp, and png files. Other formats are not tested yet. MP4 and 3gp support is only available, when ffmepg or avconv are installed.
@@ -36,14 +47,3 @@ This folder is meant for new photos to "arrive" unsorted. For example pictures f
 Normally albums get their thumbnails automatically from the respective content of the folders. The first image of the folder is used for this purpose. Usually this is the oldest one. But if a folder has only subfolders, there are no direct images in the folder from which a preview can be created. In this case, a default gray image is used. Alternatively, you can place any image named "folder.jpg" in the folder. This image will not be displayed as an image in the folder but will be used as a preview image. A custom "folder.jpg" also overwrites the preview automatically created from the content.
 
 Sometimes newly uploaded images via manual uploads are not visible as previews. The preview is generated automatically overnight or manually via the maintenance script if required.  Images uploaded via the web interface receive a preview immediately.
-
-## How to report bugs
-If the plugin does not work as expected, the errors can be reported here as new issues. I will then try to fix the problem. However, I need your help to find the cause of the problem. Important are especially the different log files.
-
-This is primarily the output of the browser's **webconsole**.  In most browsers under Windows, you can access it by pressing the <kbd>F12</kbd> key, please tell me all listed errors and warnings.
-
-The output of the **Roundcube error log** file is also useful.
-
-Sometimes the cause is also the server configuration. Helpful in these cases are the two logfiles of the webserver: **error.log** and **access.log**
-
-Please also note that I can only give very limited tips and advice on server configuration.
